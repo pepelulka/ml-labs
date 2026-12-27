@@ -4,7 +4,7 @@
 
 **Разбиение:** удалите дубликаты, затем `train_test_split(test_size=0.2, random_state=42, stratify=premium)`.
 
-Загрузка и разбиение уже написаны в шаблоне [`lab2_template.ipynb`](lab2_template.ipynb).
+Загрузка и разбиение уже написаны в ноутбуке [`lab2.ipynb`](lab2.ipynb).
 
 ## Что сделать
 

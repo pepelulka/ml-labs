@@ -2,7 +2,7 @@
 
 **Данные:** [Wholesale customers, UCI](https://archive.ics.uci.edu/dataset/292/wholesale+customers). Это 440 клиентов оптового поставщика и их годовые закупки по шести категориям: Fresh, Milk, Grocery, Frozen, Detergents_Paper, Delicassen. `Channel` (рестораны и кафе или розница) и `Region` в кластеризацию не включайте. `Channel` понадобится для внешней проверки.
 
-Загрузка данных уже написана в шаблоне [`lab3_template.ipynb`](lab3_template.ipynb).
+Загрузка данных уже написана в ноутбуке [`lab3.ipynb`](lab3.ipynb).
 
 ## Что сделать
 
